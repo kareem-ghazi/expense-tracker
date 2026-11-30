@@ -1,0 +1,529 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="15.21" multi-file="no" uid="simp5daae55946e246949013026df251c58c" creation-date="11/30/2026 22:19:24">
+  <meta>
+    <name>Expense Tracker</name>
+    <authors>Kareem Ghazi</authors>
+    <description />
+  </meta>
+  <counters models="1">
+    <entity-names>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>4</value>
+      </counter>
+    </entity-names>
+    <entity-ids>
+      <counter>
+        <item-type type-id="class" type="Class" />
+        <value>6</value>
+      </counter>
+      <counter>
+        <item-type type-id="property" type="Property" />
+        <value>33</value>
+      </counter>
+      <counter>
+        <item-type type-id="universal-connector" type="Universal Connector" />
+        <value>2</value>
+      </counter>
+      <counter>
+        <item-type type-id="relationship" type="Association" />
+        <value>8</value>
+      </counter>
+      <counter>
+        <item-type type-id="reception" type="Reception" />
+        <value>4</value>
+      </counter>
+      <counter>
+        <item-type type-id="signal" type="Signal" />
+        <value>2</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.DiagramItems.Fields.OperationField</type>
+        <value>37</value>
+      </counter>
+    </fields>
+  </counters>
+  <alias-groups />
+  <management uid="md-8abee1a6256b40d8a0aa8fc51a08dc3d" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name>Kareem</first-name>
+        <last-name>Ghazi</last-name>
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-40b19ff99a604c3186f5a738618b2a22" name="" order-index="-1" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <parameters />
+      <types>
+        <type id="Class:c97083c010cc4e5984cc4a1fa9ddb00b" name="User" class-ref="c97083c010cc4e5984cc4a1fa9ddb00b" />
+        <type id="Class:1d67d17227ba4eb9905317b639bd2406" name="ExpenseCategory" class-ref="1d67d17227ba4eb9905317b639bd2406" />
+        <type id="Class:d2a876f9cf1047cfbe7fb4aa06bb5602" name="ExpenseTracker" class-ref="d2a876f9cf1047cfbe7fb4aa06bb5602" />
+        <type id="list" name="list" />
+        <type id="Class:870ce95435ea40d0870dfe7eb35f8b0c" name="Expense" class-ref="870ce95435ea40d0870dfe7eb35f8b0c" />
+      </types>
+    </custom-types>
+  </types>
+  <items>
+    <item id="1d8b9fa18bf84284b2f2fff8610b679a" cid="SGN001" type="signal" creator="" creation-date="11/30/2026 23:02:16" />
+    <item id="bbb4fb6b1a534cf4bc7fc1b47f56efcb" cid="PROP027" type="property" owner="544b2bd6259b4270be24c430b96aeadb" creator="" creation-date="11/30/2026 23:05:20" visibility="private">
+      <structural-feature multiplicity="1" type="Expense" type-id="Class:870ce95435ea40d0870dfe7eb35f8b0c" />
+    </item>
+    <item id="98003769e90e4beab2a70c597b7005fb" cid="PROP024" type="property" owner="53e69be1609646cba792fcfa7e6946de" creator="" creation-date="11/30/2026 23:04:27" visibility="private">
+      <structural-feature multiplicity="0..*" type="Expense" type-id="Class:870ce95435ea40d0870dfe7eb35f8b0c" />
+    </item>
+    <item id="a1f8bec1d0bd4a91b5002e04f0c29c79" cid="PROP031" type="property" owner="b06e15f8d92f483c97d737206e15547d" creator="" creation-date="11/30/2026 23:14:01" visibility="private">
+      <structural-feature multiplicity="1" type="ExpenseTracker" type-id="Class:d2a876f9cf1047cfbe7fb4aa06bb5602" />
+      <property aggregation="composite" />
+    </item>
+    <item id="b057b5860ccd4ce39e54d0c581d4ded3" cid="PROP032" type="property" owner="b06e15f8d92f483c97d737206e15547d" creator="" creation-date="11/30/2026 23:14:01" visibility="private">
+      <structural-feature multiplicity="0..*" />
+    </item>
+    <item id="21cabfc29a8747909ccae68d1acbe4db" cid="PROP023" type="property" owner="53e69be1609646cba792fcfa7e6946de" creator="" creation-date="11/30/2026 23:04:27" visibility="private">
+      <structural-feature multiplicity="1" type="User" type-id="Class:c97083c010cc4e5984cc4a1fa9ddb00b" />
+      <property aggregation="composite" />
+    </item>
+    <item id="aa5a4f2cd4104446a495618d568c360b" cid="PROP028" type="property" owner="544b2bd6259b4270be24c430b96aeadb" creator="" creation-date="11/30/2026 23:05:20" visibility="private">
+      <structural-feature multiplicity="1" type="ExpenseCategory" type-id="Class:1d67d17227ba4eb9905317b639bd2406" />
+    </item>
+  </items>
+  <models>
+    <model id="pd40efa15c17743f3953ab7a6ba09f7f1_955763692" name="Model" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>11/30/2026 22:19:24</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items />
+      <sub-models />
+      <diagram type="uml-class" id="p973fcc5f455b4d1ea8379120123594b6_749189496" name="Class Diagram" order-index="1" uid="" name-style="" auto-routed-paths="false" default-line-style="default" view-location="-415,-68" zoom="0.7">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="solid" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>11/30/2026 22:19:24</creation-date>
+          <change-date>11/30/2026 23:22:42</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <abstract-items>
+          <item id="b06e15f8d92f483c97d737206e15547d" cid="REL007" type="relationship" creator="" creation-date="11/30/2026 23:14:01" from="d2a876f9cf1047cfbe7fb4aa06bb5602" to="53e69be1609646cba792fcfa7e6946de" visibility="package">
+            <owned-items />
+            <relation from="d2a876f9cf1047cfbe7fb4aa06bb5602" to="53e69be1609646cba792fcfa7e6946de" derived="false">
+              <start-role id="umlar-3c083d87-bb88-4332-b6f2-da62a8e58a9a" name="" navigability="" association-type="composition" visibility="private" property-ref="a1f8bec1d0bd4a91b5002e04f0c29c79" />
+              <end-role id="umlar-6fbcb296-239b-4d53-b3f4-58a6cd26aef5" name="" navigability="" association-type="association" visibility="private" property-ref="b057b5860ccd4ce39e54d0c581d4ded3" />
+            </relation>
+          </item>
+          <item id="ea3f1156d7584912b66f45e93e58efaa" cid="PROP012" type="property" name="name" owner="c97083c010cc4e5984cc4a1fa9ddb00b" creator="" creation-date="11/30/2026 22:29:48" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="870ce95435ea40d0870dfe7eb35f8b0c" cid="C001" type="class" name="Expense" creator="" creation-date="11/30/2026 22:20:09">
+            <owned-items />
+            <attributes>
+              <attribute id="a5ae7c819b75843e68db6ff51a0b857b7373" cid="PROP022" name="id" creation-date="11/30/2026 23:01:58" property-ref="b05bd535b09445f7a18fd230aae6ca08" />
+              <attribute id="a33555eb7815e47a1bfdd43a366a99dfc200" cid="PROP001" name="description" creation-date="11/30/2026 22:20:23" property-ref="3f9ad17e3958422f812334c46c1ade1d" />
+              <attribute id="a9069d878895f4bb2b420a922f195ad54477" cid="PROP002" name="amount" creation-date="11/30/2026 22:20:36" property-ref="6115a8308ec247e8af229eea504a4c2f" />
+              <attribute id="abc87db0f9f4a480b844892225e37fe68892" cid="PROP003" name="date" creation-date="11/30/2026 22:23:00" property-ref="f9b4ce6dbf8d46bdb0f3ccde6c9d9123" />
+              <attribute id="a2fc9289060244d41b2f34716ac353876160" cid="PROP004" name="category" creation-date="11/30/2026 22:25:42" property-ref="c6703b40452c44c0aff368e702d0afac" />
+            </attributes>
+            <operations>
+              <operation id="o857e2d2881724df492c263daa2d8b34a74" cid="OP033" name="Expense" creation-date="11/30/2026 23:22:09" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pd98e82d333db4f72a1fc14d9b9f4a9b7" name="description" type="String" type-id="Uml.String" creation-date="11/30/2026 23:22:09">
+                    <tagged-values>
+                      <tagged-value id="tv5f7ca307c37c4d5ba79e8338fb8572ad" name="set_description" type="reference" multiple="false" hidden="false" ref="3f9ad17e3958422f812334c46c1ade1d" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="pc288ab7dba204333afe528d1c8fa0b46" name="amount" type="Real" type-id="Uml.Real" creation-date="11/30/2026 23:22:09">
+                    <tagged-values>
+                      <tagged-value id="tv86034b4323f54097b87f98ce4e35e4d3" name="set_amount" type="reference" multiple="false" hidden="false" ref="6115a8308ec247e8af229eea504a4c2f" />
+                    </tagged-values>
+                  </parameter>
+                </parameters>
+                <stereotypes>
+                  <stereotype>create</stereotype>
+                </stereotypes>
+              </operation>
+              <operation id="oa77731f80db745adb7cd9fa09e7356d4451" cid="OP022" name="Expense" creation-date="11/30/2026 22:54:34" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pd7191943038645abba7de8f8d55bc850" name="description" type="String" type-id="Uml.String" creation-date="11/30/2026 22:54:34">
+                    <tagged-values>
+                      <tagged-value id="tvc9309a9bcfbe4c79a56e4cb219c67c72" name="set_description" type="reference" multiple="false" hidden="false" ref="3f9ad17e3958422f812334c46c1ade1d" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="p688ca90e8f27426086e56c27d5ee9858" name="amount" type="Real" type-id="Uml.Real" creation-date="11/30/2026 22:54:34">
+                    <tagged-values>
+                      <tagged-value id="tvbe870a9785bf4e559a3555c66ce52ff4" name="set_amount" type="reference" multiple="false" hidden="false" ref="6115a8308ec247e8af229eea504a4c2f" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="pbb36132508ef40e58d4c8ce3bb6a9c96" name="category" type="ExpenseCategory" type-id="Class:1d67d17227ba4eb9905317b639bd2406" creation-date="11/30/2026 22:54:34">
+                    <tagged-values>
+                      <tagged-value id="tv98ad138308e5459fb86e2154acbd5328" name="set_category" type="reference" multiple="false" hidden="false" ref="c6703b40452c44c0aff368e702d0afac" />
+                    </tagged-values>
+                  </parameter>
+                </parameters>
+                <stereotypes>
+                  <stereotype>create</stereotype>
+                </stereotypes>
+              </operation>
+              <operation id="occcb22e3006b4a6c9198286b7542498d943" cid="OP023" name="Expense" creation-date="11/30/2026 22:55:05" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pbb4f67f7ff6a4afe900c47e5399569ad" name="amount" type="Real" type-id="Uml.Real" creation-date="11/30/2026 22:55:05">
+                    <tagged-values>
+                      <tagged-value id="tvd7f1328935c345ba9404aedd451e3982" name="set_amount" type="reference" multiple="false" hidden="false" ref="6115a8308ec247e8af229eea504a4c2f" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="p8a9bcc0274d34a1dba364a7928e58c88" name="category" type="ExpenseCategory" type-id="Class:1d67d17227ba4eb9905317b639bd2406" creation-date="11/30/2026 22:55:05">
+                    <tagged-values>
+                      <tagged-value id="tvdacee44862f5415db1456910779b2c9f" name="set_category" type="reference" multiple="false" hidden="false" ref="c6703b40452c44c0aff368e702d0afac" />
+                    </tagged-values>
+                  </parameter>
+                </parameters>
+                <stereotypes>
+                  <stereotype>create</stereotype>
+                </stereotypes>
+              </operation>
+              <operation id="o6dbc2c5c6d4444db8d5c7a385b57a497669" cid="OP024" name="Expense" creation-date="11/30/2026 22:55:22" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pde3a9faa6b59440da491a328f352d9b6" name="amount" type="Real" type-id="Uml.Real" creation-date="11/30/2026 22:55:22">
+                    <tagged-values>
+                      <tagged-value id="tv7b965c138986466e852f55b38f73efff" name="set_amount" type="reference" multiple="false" hidden="false" ref="6115a8308ec247e8af229eea504a4c2f" />
+                    </tagged-values>
+                  </parameter>
+                </parameters>
+                <stereotypes>
+                  <stereotype>create</stereotype>
+                </stereotypes>
+              </operation>
+              <operation id="o34834464014442d398732d4f99554b20767" cid="OP001" name="updateDescription" creation-date="11/30/2026 22:21:34" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pa208a672db4542b9964fa305cbf85a23" name="String description" type="" type-id="" creation-date="11/30/2026 22:21:46" />
+                </parameters>
+              </operation>
+              <operation id="o558497a72cf74ce7a86ce360e09aca5e66" cid="OP002" name="updateAmount" creation-date="11/30/2026 22:22:29" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pa331a7af45c44180aa488223331c5274" name="Real amount" type="" type-id="" creation-date="11/30/2026 22:22:36" />
+                </parameters>
+              </operation>
+              <operation id="o2545ebfe47fd4f8b922e68740e4019d2108" cid="OP035" name="updateCategory" creation-date="11/30/2026 23:23:50" type="" type-id="" visibility="public" />
+              <operation id="o15b0264b4e484790b9f3449893e50a25659" cid="OP003" name="update" creation-date="11/30/2026 22:22:39" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p971073d63e7f49358f0ff7b6d393ec67" name="String description" type="" type-id="" creation-date="11/30/2026 22:22:46" />
+                  <parameter id="pa9d07a1d7c8d42958aeeb9761553b419" name="Real amount" type="" type-id="" creation-date="11/30/2026 22:22:46" />
+                </parameters>
+              </operation>
+              <operation id="o076bae02510c45c690045fb5496b1655953" cid="OP005" name="getDate" creation-date="11/30/2026 22:24:36" type="DateTime" type-id="Uml.DateTime" visibility="public" />
+              <operation id="o7273a7d448a84992917c302a3532f548595" cid="OP006" name="getAmount" creation-date="11/30/2026 22:24:44" type="Real" type-id="Uml.Real" visibility="public" />
+              <operation id="oad302cb951614bd28dbfcc87aa08dcb6883" cid="OP007" name="getDescription" creation-date="11/30/2026 22:24:48" type="String" type-id="Uml.String" visibility="public" />
+              <operation id="o14850a335397437490e78ddeeee5b2a8307" cid="OP034" name="getID" creation-date="11/30/2026 23:23:18" type="Integer" type-id="Uml.Integer" visibility="public" />
+              <operation id="oa513ab4b897b484b9c1ccecbe234159322" cid="OP036" name="getCategory" creation-date="11/30/2026 23:29:06" type="ExpenseCategory" type-id="Class:1d67d17227ba4eb9905317b639bd2406" visibility="public" />
+              <operation id="o48d110a88425400984b1bf5fb6fb9d5a234" cid="OP004" name="__str__" creation-date="11/30/2026 22:23:59" type="String" type-id="Uml.String" visibility="public" />
+            </operations>
+          </item>
+          <item id="ba6a3d6e28d0412d831f56649a55d712" cid="PROP015" type="property" name="expenses" owner="c97083c010cc4e5984cc4a1fa9ddb00b" creator="" creation-date="11/30/2026 22:31:10" visibility="private">
+            <structural-feature multiplicity="Expense" type="list" type-id="list" />
+          </item>
+          <item id="6115a8308ec247e8af229eea504a4c2f" cid="PROP002" type="property" name="amount" owner="870ce95435ea40d0870dfe7eb35f8b0c" creator="" creation-date="11/30/2026 22:20:36" visibility="private">
+            <structural-feature type="Real" type-id="Uml.Real" />
+          </item>
+          <item id="3f9ad17e3958422f812334c46c1ade1d" cid="PROP001" type="property" name="description" owner="870ce95435ea40d0870dfe7eb35f8b0c" creator="" creation-date="11/30/2026 22:20:23" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="6578f80f7e3b4c6096c8c301b0ee30fc" cid="PROP009" type="property" name="name" owner="1d67d17227ba4eb9905317b639bd2406" creator="" creation-date="11/30/2026 22:27:41" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="c6703b40452c44c0aff368e702d0afac" cid="PROP004" type="property" name="category" owner="870ce95435ea40d0870dfe7eb35f8b0c" creator="" creation-date="11/30/2026 22:25:42" visibility="private">
+            <structural-feature type="ExpenseCategory" type-id="Class:1d67d17227ba4eb9905317b639bd2406" />
+          </item>
+          <item id="f36a8c37818f43ef9463fd7f19058caf" cid="PROP010" type="property" name="description" owner="1d67d17227ba4eb9905317b639bd2406" creator="" creation-date="11/30/2026 22:27:46" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="aaefbc7cb8274504a992edb44b9008af" cid="PROP013" type="property" name="dateOfBirth" owner="c97083c010cc4e5984cc4a1fa9ddb00b" creator="" creation-date="11/30/2026 22:29:53" visibility="private">
+            <structural-feature type="DateTime" type-id="Uml.DateTime" />
+          </item>
+          <item id="1d67d17227ba4eb9905317b639bd2406" cid="C003" type="class" name="ExpenseCategory" creator="" creation-date="11/30/2026 22:27:27">
+            <owned-items />
+            <attributes>
+              <attribute id="a47d3dce571c14900a141023cb49ba361230" cid="PROP009" name="name" creation-date="11/30/2026 22:27:41" property-ref="6578f80f7e3b4c6096c8c301b0ee30fc" />
+              <attribute id="a6cf0670d58e34fad83f3e6ca78c3715a60" cid="PROP010" name="description" creation-date="11/30/2026 22:27:46" property-ref="f36a8c37818f43ef9463fd7f19058caf" />
+            </attributes>
+            <operations>
+              <operation id="o69f93bbe48a241fa8aa307344b9940ff383" cid="OP008" name="getName" creation-date="11/30/2026 22:27:55" type="String" type-id="Uml.String" visibility="public" />
+              <operation id="o63e67624a12d40c0bb727e4bec91d25e657" cid="OP009" name="getDescription" creation-date="11/30/2026 22:28:20" type="String" type-id="Uml.String" visibility="public" />
+            </operations>
+          </item>
+          <item id="97c14a0617db4cee9b65376e2f6a66d7" cid="ELEM003" type="reception" owner="c97083c010cc4e5984cc4a1fa9ddb00b" creator="" creation-date="11/30/2026 23:02:34" visibility="private">
+            <stereotypes>
+              <stereotype name="signal" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="97c14a0617db4cee9b65376e2f6a66d7_signal_c" type="signal" creation-date="11/30/2026 23:02:34" ref="" />
+            </stereotype-instances>
+          </item>
+          <item id="49c19e11805546d4b7a5faf1f6041964" cid="PROP020" type="property" name="users" owner="d2a876f9cf1047cfbe7fb4aa06bb5602" creator="" creation-date="11/30/2026 22:52:23" visibility="private">
+            <structural-feature multiplicity="User" type="list" type-id="list" />
+          </item>
+          <item id="d2a876f9cf1047cfbe7fb4aa06bb5602" cid="C004" type="class" name="ExpenseTracker" creator="" creation-date="11/30/2026 22:29:02">
+            <owned-items />
+            <attributes>
+              <attribute id="ad43581de6a7f40c89819580f43c133ca323" cid="PROP020" name="users" creation-date="11/30/2026 22:52:23" property-ref="49c19e11805546d4b7a5faf1f6041964" />
+            </attributes>
+            <operations>
+              <operation id="ofb32fe850c484eda9fe34d8c315159f8950" cid="OP030" name="login" creation-date="11/30/2026 22:59:35" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pa4dacb716c1e4a35826145c634465a24" name="String name" type="" type-id="" creation-date="11/30/2026 22:59:47" />
+                  <parameter id="pbfc99e25c1114f0a8e6ad60a41df9ed6" name="String password" type="" type-id="" creation-date="11/30/2026 22:59:47" />
+                </parameters>
+              </operation>
+              <operation id="o8d6d6ddbabbe412d815452ff337a5843842" cid="OP019" name="viewExpenses" creation-date="11/30/2026 22:50:14" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pcde429a054cc47429cc01678c6d5baf6" name="User user" type="" type-id="" creation-date="11/30/2026 22:50:22" />
+                  <parameter id="pf51a024e7fd8414c989f6535d112b908" name="Boolean verbose" type="" type-id="" creation-date="11/30/2026 22:51:08" />
+                  <parameter id="p70aaffc6fb604d339e7e2c18e38ef2b3" name="Integer month" type="" type-id="" creation-date="11/30/2026 22:51:41" />
+                  <parameter id="p7a04e5a12e0b472bbed2186a9fba43ef" name="ExpenseCategory filterBy" type="" type-id="" creation-date="11/30/2026 23:01:05" />
+                </parameters>
+              </operation>
+              <operation id="oa903b51f85854095a461c9aad8d27b41584" cid="OP028" name="createBudget" creation-date="11/30/2026 22:58:16" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p81b93768ac684c4488036c02e72300a9" name="User user" type="" type-id="" creation-date="11/30/2026 22:58:29" />
+                  <parameter id="pb85b9c2270e6465eba8fb85a6cd35f38" name="Real budget" type="" type-id="" creation-date="11/30/2026 22:58:29" />
+                  <parameter id="p73f662f9cee648728149444f20777a96" name="Integer month" type="" type-id="" creation-date="11/30/2026 23:25:32" />
+                </parameters>
+              </operation>
+              <operation id="o3c87791a563e485fa51c1014fbbbe6b0440" cid="OP029" name="exportExpenses" creation-date="11/30/2026 22:58:41" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p9b98f7b36ef548518aa25a46911c5dce" name="User user" type="" type-id="" creation-date="11/30/2026 22:58:48" />
+                </parameters>
+              </operation>
+              <operation id="oef8273bcb3344ce992c31a288e8a704d58" cid="OP021" name="__str__" creation-date="11/30/2026 22:52:58" type="String" type-id="Uml.String" visibility="public" />
+            </operations>
+          </item>
+          <item id="53e69be1609646cba792fcfa7e6946de" cid="REL003" type="relationship" creator="" creation-date="11/30/2026 23:04:27" from="c97083c010cc4e5984cc4a1fa9ddb00b" to="870ce95435ea40d0870dfe7eb35f8b0c" visibility="package">
+            <owned-items />
+            <relation from="c97083c010cc4e5984cc4a1fa9ddb00b" to="870ce95435ea40d0870dfe7eb35f8b0c" derived="false">
+              <start-role id="umlar-ed0e1ecb-50d0-406e-8465-0f4c45f92f71" name="" navigability="" association-type="composition" visibility="private" property-ref="21cabfc29a8747909ccae68d1acbe4db" />
+              <end-role id="umlar-96a805a2-cf7a-4ae6-8672-870e5a095558" name="" navigability="" association-type="association" visibility="private" property-ref="98003769e90e4beab2a70c597b7005fb" />
+            </relation>
+          </item>
+          <item id="5d8232b1193445c3a72b5a252b8c9eaa" cid="ELEM002" type="reception" owner="870ce95435ea40d0870dfe7eb35f8b0c" creator="" creation-date="11/30/2026 23:02:11" visibility="private">
+            <stereotypes>
+              <stereotype name="signal" />
+            </stereotypes>
+            <stereotype-instances>
+              <stereotype id="5d8232b1193445c3a72b5a252b8c9eaa_signal_c" type="signal" creation-date="11/30/2026 23:02:16" ref="" />
+            </stereotype-instances>
+            <owned-items>
+              <owned-item role="Signal" ref="1d8b9fa18bf84284b2f2fff8610b679a" exclusive="false" />
+            </owned-items>
+          </item>
+          <item id="a07ce71715ad4280880016e61062d233" cid="PROP014" type="property" name="password" owner="c97083c010cc4e5984cc4a1fa9ddb00b" creator="" creation-date="11/30/2026 22:30:52" visibility="private">
+            <structural-feature type="String" type-id="Uml.String" />
+          </item>
+          <item id="544b2bd6259b4270be24c430b96aeadb" cid="REL005" type="relationship" creator="" creation-date="11/30/2026 23:05:20" from="870ce95435ea40d0870dfe7eb35f8b0c" to="1d67d17227ba4eb9905317b639bd2406" visibility="package">
+            <owned-items />
+            <relation from="870ce95435ea40d0870dfe7eb35f8b0c" to="1d67d17227ba4eb9905317b639bd2406" derived="false">
+              <start-role id="umlar-fcbc0447-a148-40cd-a154-edab540aecc9" name="" navigability="" association-type="composition" visibility="private" property-ref="bbb4fb6b1a534cf4bc7fc1b47f56efcb" />
+              <end-role id="umlar-bf860f05-ca6b-42e3-8fba-e7145f8c4807" name="" navigability="" association-type="association" visibility="private" property-ref="aa5a4f2cd4104446a495618d568c360b" />
+            </relation>
+          </item>
+          <item id="b05bd535b09445f7a18fd230aae6ca08" cid="PROP022" type="property" name="id" owner="870ce95435ea40d0870dfe7eb35f8b0c" creator="" creation-date="11/30/2026 23:01:58" visibility="private">
+            <structural-feature type="Integer" type-id="Uml.Integer" />
+          </item>
+          <item id="f9b4ce6dbf8d46bdb0f3ccde6c9d9123" cid="PROP003" type="property" name="date" owner="870ce95435ea40d0870dfe7eb35f8b0c" creator="" creation-date="11/30/2026 22:23:00" visibility="private">
+            <structural-feature type="DateTime" type-id="Uml.DateTime" />
+          </item>
+          <item id="c97083c010cc4e5984cc4a1fa9ddb00b" cid="C005" type="class" name="User" creator="" creation-date="11/30/2026 22:29:32">
+            <owned-items />
+            <attributes>
+              <attribute id="a6f16620ab0eb4cfcb02f3971b6f2b161354" cid="PROP012" name="name" creation-date="11/30/2026 22:29:48" property-ref="ea3f1156d7584912b66f45e93e58efaa" />
+              <attribute id="af542a89c1a5b4e2fbf8c91d4ad199d54361" cid="PROP013" name="dateOfBirth" creation-date="11/30/2026 22:29:53" property-ref="aaefbc7cb8274504a992edb44b9008af" />
+              <attribute id="a982d1b2b798a4608a36f2d987c9ce8dd269" cid="PROP014" name="password" creation-date="11/30/2026 22:30:52" property-ref="a07ce71715ad4280880016e61062d233" />
+              <attribute id="a82391da956ab4a2b83c748e2f0d832c9417" cid="PROP015" name="expenses" creation-date="11/30/2026 22:31:10" property-ref="ba6a3d6e28d0412d831f56649a55d712" />
+              <attribute id="ae2ac78a594604eca9a01e78db4df2256856" cid="PROP021" name="budget" creation-date="11/30/2026 22:53:31" property-ref="0ac30c12754d4570a612fb6bd67ec05b" />
+            </attributes>
+            <operations>
+              <operation id="o297cdf7f6b044a2eaa52d36a532959bc690" cid="OP031" name="User" creation-date="11/30/2026 23:03:36" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p78a6cf306c80470c82db15743f9ceef7" name="name" type="String" type-id="Uml.String" creation-date="11/30/2026 23:03:36">
+                    <tagged-values>
+                      <tagged-value id="tva3fa3af13b4a4dc3a5c12f98775bb514" name="set_name" type="reference" multiple="false" hidden="false" ref="ea3f1156d7584912b66f45e93e58efaa" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="p59438adee6494347b59a12c8c309d0e9" name="dateOfBirth" type="DateTime" type-id="Uml.DateTime" creation-date="11/30/2026 23:03:36">
+                    <tagged-values>
+                      <tagged-value id="tvf555b7b8dbdd4b6ebfd2aa8c33e81d46" name="set_dateOfBirth" type="reference" multiple="false" hidden="false" ref="aaefbc7cb8274504a992edb44b9008af" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="p14a6af4dc6804975a009001b2a8332f8" name="password" type="String" type-id="Uml.String" creation-date="11/30/2026 23:03:36">
+                    <tagged-values>
+                      <tagged-value id="tv73b852bb50ee4cb9b0eb949cfab59771" name="set_password" type="reference" multiple="false" hidden="false" ref="a07ce71715ad4280880016e61062d233" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="p16b6acf27bc644058eead15cdae2e1c4" name="budget" type="Real" type-id="Uml.Real" creation-date="11/30/2026 23:03:36">
+                    <tagged-values>
+                      <tagged-value id="tv0e73005b9cc547e7b725877a305951f0" name="set_budget" type="reference" multiple="false" hidden="false" ref="0ac30c12754d4570a612fb6bd67ec05b" />
+                    </tagged-values>
+                  </parameter>
+                </parameters>
+                <stereotypes>
+                  <stereotype>create</stereotype>
+                </stereotypes>
+              </operation>
+              <operation id="o5c2a2ad55cad4008a1d43c9e88e4bf60277" cid="OP032" name="User" creation-date="11/30/2026 23:03:54" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p8dc22145ba024ece83c43885c0e6157d" name="name" type="String" type-id="Uml.String" creation-date="11/30/2026 23:03:54">
+                    <tagged-values>
+                      <tagged-value id="tv301df82c7fb14cbe92f4cc3359cf7097" name="set_name" type="reference" multiple="false" hidden="false" ref="ea3f1156d7584912b66f45e93e58efaa" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="p57a4f2b468334adf9ec5836dfafcc013" name="dateOfBirth" type="DateTime" type-id="Uml.DateTime" creation-date="11/30/2026 23:03:54">
+                    <tagged-values>
+                      <tagged-value id="tv0e988bad0c534ed8bf45aa8689063e4f" name="set_dateOfBirth" type="reference" multiple="false" hidden="false" ref="aaefbc7cb8274504a992edb44b9008af" />
+                    </tagged-values>
+                  </parameter>
+                  <parameter id="p0a7e8894ab4443d382eed54dc50a5195" name="password" type="String" type-id="Uml.String" creation-date="11/30/2026 23:03:54">
+                    <tagged-values>
+                      <tagged-value id="tv91ac9c162229491392ea297059e8bfc8" name="set_password" type="reference" multiple="false" hidden="false" ref="a07ce71715ad4280880016e61062d233" />
+                    </tagged-values>
+                  </parameter>
+                </parameters>
+                <stereotypes>
+                  <stereotype>create</stereotype>
+                </stereotypes>
+              </operation>
+              <operation id="o67861ebee5f5490aa10c8fb8f9b2e31d947" cid="OP010" name="getName" creation-date="11/30/2026 22:32:56" type="String" type-id="Uml.String" visibility="public" />
+              <operation id="o35f99199334b42408eb79b013d4978a4851" cid="OP011" name="getAge" creation-date="11/30/2026 22:33:06" type="Integer" type-id="Uml.Integer" visibility="public" />
+              <operation id="o3e253ba9f7d5403b921813cbe89cce22730" cid="OP012" name="getExpenses" creation-date="11/30/2026 22:33:16" type="list" type-id="list" multiplicity="Expense" visibility="public" />
+              <operation id="o6338bebeb0524e589d6ff12a3b7df260320" cid="OP026" name="getBudget" creation-date="11/30/2026 22:56:22" type="Real" type-id="Uml.Real" visibility="public" />
+              <operation id="ob56983bc7b9a4465919fa81ca3a6c14b161" cid="OP025" name="setBudget" creation-date="11/30/2026 22:56:13" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p834380185fb5442a9561f07614622122" name="Real budget" type="" type-id="" creation-date="11/30/2026 22:56:18" />
+                </parameters>
+              </operation>
+              <operation id="oa3fba86c22d8411993e2d690cfb93945772" cid="OP013" name="addExpense" creation-date="11/30/2026 22:33:26" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="pad6e95581f4b4bad84b04b0d1c76d71e" name="Expense expense" type="" type-id="" creation-date="11/30/2026 22:34:45" />
+                </parameters>
+              </operation>
+              <operation id="od38cc807ace54a96a8b572cc8c5a2a6e828" cid="OP014" name="removeExpense" creation-date="11/30/2026 22:34:15" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p5b8d9dc4087745deb2d9ec498a50e955" name="Integer id" type="" type-id="" creation-date="11/30/2026 22:35:03" />
+                </parameters>
+              </operation>
+              <operation id="o8541463761434984ac41e645f7b89b8d194" cid="OP016" name="updateExpense" creation-date="11/30/2026 22:37:19" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p711df42f8c324d3388bc7068df310765" name="Integer id" type="" type-id="" creation-date="11/30/2026 22:37:35" />
+                  <parameter id="pb49d12d09c0f49eda174bbe0bc9dbfb5" name="String description" type="" type-id="" creation-date="11/30/2026 22:37:35" />
+                </parameters>
+              </operation>
+              <operation id="o6aca8326b7a343a78a6e6d4c5e5b3056924" cid="OP017" name="updateExpense" creation-date="11/30/2026 22:38:01" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p300e2efced9e46a09386a0bf58ef7adf" name="Integer id" type="" type-id="" creation-date="11/30/2026 22:39:52" />
+                  <parameter id="p2f8494eff3fd4ba2bd0ea6d2327dc08e" name="Real amount" type="" type-id="" creation-date="11/30/2026 22:39:52" />
+                </parameters>
+              </operation>
+              <operation id="ob2ed64a2620d414694ab19dabef20ef880" cid="OP018" name="updateExpense" creation-date="11/30/2026 22:38:31" type="" type-id="" visibility="public">
+                <parameters>
+                  <parameter id="p0cfa9bf69fbd4174a12431c28aa5bb93" name="Integer id" type="" type-id="" creation-date="11/30/2026 22:39:53" />
+                  <parameter id="p793c278fd36645fab8663ab25b1ee552" name="String description" type="" type-id="" creation-date="11/30/2026 22:39:53" />
+                  <parameter id="pbb5a3373cea34e11b17ebd9e78fb44e6" name="Real amount" type="" type-id="" creation-date="11/30/2026 22:39:53" />
+                </parameters>
+              </operation>
+              <operation id="o381ccb8c73e74bc19b2c3a81f95526b854" cid="OP027" name="__str__" creation-date="11/30/2026 22:57:21" type="String" type-id="Uml.String" visibility="public" />
+            </operations>
+          </item>
+          <item id="0ac30c12754d4570a612fb6bd67ec05b" cid="PROP021" type="property" name="budget" owner="c97083c010cc4e5984cc4a1fa9ddb00b" creator="" creation-date="11/30/2026 22:53:31" visibility="private">
+            <structural-feature type="Real" type-id="Uml.Real" />
+          </item>
+        </abstract-items>
+        <layer id="32db56d0b7b64e448745b80bfd56ef42" name="Default" visible="true" enabled="true" locked="false">
+          <item id="870ce95435ea40d0870dfe7eb35f8b0c" iid="b440cd2833ab4bf3b569f877ad206fd3" show-fields="true" creation-date="11/30/2026 22:20:09" order-index="0" type="entity">
+            <layout ax="42" ay="35" awidth="337" aheight="436" x="42" y="35" width="275" height="398" />
+            <classifier />
+            <class />
+          </item>
+          <item id="1d67d17227ba4eb9905317b639bd2406" iid="2cd4ff5a9fd0463fb27630ae0e7ae76c" creation-date="11/30/2026 22:27:27" order-index="2" type="entity">
+            <layout ax="460" ay="35" awidth="210" aheight="160" x="460" y="35" width="210" height="160" />
+            <classifier />
+            <class />
+          </item>
+          <item id="d2a876f9cf1047cfbe7fb4aa06bb5602" iid="143dfe78261d4345859ff8fae371e6ca" show-fields="true" creation-date="11/30/2026 22:29:02" order-index="4" type="entity">
+            <layout ax="-403" ay="35" awidth="386" aheight="209" x="-403" y="35" width="386" height="209" />
+            <classifier />
+            <class />
+          </item>
+          <item id="c97083c010cc4e5984cc4a1fa9ddb00b" iid="4dd7da07aea84c449c4725c0f2ce3ea6" show-fields="true" creation-date="11/30/2026 22:29:32" order-index="5" type="entity">
+            <layout ax="428" ay="266" awidth="386" aheight="457" x="428" y="266" width="386" height="457" />
+            <classifier />
+            <class />
+          </item>
+          <item id="53e69be1609646cba792fcfa7e6946de" iid="2970d12647a243e2aa550e4689a01051" creation-date="11/30/2026 23:04:27" order-index="6" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="428" y1="494" x2="210" y2="471" start-border-pos="0.875" end-border-pos="0.6253709198813057" start-local-pos="213" end-local-pos="168" name-position="-41,63">
+              <points>
+                <point x="428" y="494" />
+                <point x="210" y="494.5" />
+                <point x="210" y="471" />
+              </points>
+            </layout>
+            <relation from="c97083c010cc4e5984cc4a1fa9ddb00b" from-iid="4dd7da07aea84c449c4725c0f2ce3ea6" to="870ce95435ea40d0870dfe7eb35f8b0c" to-iid="b440cd2833ab4bf3b569f877ad206fd3" />
+          </item>
+          <item id="b06e15f8d92f483c97d737206e15547d" iid="d39a32b3b3694be38db43c9f8b93d4a5" creation-date="11/30/2026 23:14:01" order-index="8" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="false" auto-path="" x1="-210" y1="244" x2="425" y2="494" start-border-pos="0.625" end-border-pos="0.01073345868882253" start-local-pos="193" end-local-pos="255" name-position="0,20">
+              <points>
+                <point x="-210" y="244" />
+                <point x="-210.5" y="492" />
+                <point x="425" y="494" />
+              </points>
+            </layout>
+            <relation from="d2a876f9cf1047cfbe7fb4aa06bb5602" from-iid="143dfe78261d4345859ff8fae371e6ca" to="53e69be1609646cba792fcfa7e6946de" to-iid="2970d12647a243e2aa550e4689a01051" />
+          </item>
+          <item id="544b2bd6259b4270be24c430b96aeadb" iid="2381cfca539c430eb7868fc0c0947ad4" creation-date="11/30/2026 23:05:20" order-index="7" type="relation">
+            <layout start-role-position="25,15" end-role-position="25,-15" end-role-width="56" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="oblique" lock-start-point="true" lock-end-point="true" lock-to-fields="true" auto-path="" x1="379" y1="242" x2="460" y2="115" start-border-pos="0.3684059633027523" end-border-pos="0.875" start-local-pos="207" end-local-pos="188" name-position="0,20">
+              <points>
+                <point x="379" y="242" />
+                <point x="428" y="242" />
+                <point x="428" y="115" />
+                <point x="460" y="115" />
+              </points>
+            </layout>
+            <relation from="870ce95435ea40d0870dfe7eb35f8b0c" from-iid="b440cd2833ab4bf3b569f877ad206fd3" from-field="occcb22e3006b4a6c9198286b7542498d943" to="1d67d17227ba4eb9905317b639bd2406" to-iid="2cd4ff5a9fd0463fb27630ae0e7ae76c" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>
