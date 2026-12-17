@@ -5,13 +5,13 @@ from expense_category import ExpenseCategory
 class Expense:
     def __init__(self,
                  *,
+                 id: int,
                  amount: float,
                  date: datetime = datetime.now(),
                  description: str = "No provided description.",
                  expenseCategory: ExpenseCategory = ExpenseCategory.GENERAL) -> None:
 
-        # TODO: add some auto incrementation
-        self.id = 1
+        self.id = id
         self.amount = amount
         self.date = date
         self.description = description
