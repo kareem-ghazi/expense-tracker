@@ -22,13 +22,13 @@ class Expense:
         return self.__amount
 
     @amount.setter
-    def amount(self, amount: float):
+    def amount(self, amount: float) -> None:
         if amount <= 0:
             raise ValueError("Expense amount is invalid.")
 
         self.__amount = amount
 
-    def update(self, *, amount: float, description: str | None = None):
+    def update(self, *, amount: float, description: str | None = None) -> None:
         self.amount = amount
 
         if description is not None:

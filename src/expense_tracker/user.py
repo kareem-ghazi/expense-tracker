@@ -9,7 +9,7 @@ class User:
         self.username = username
         self.hashed_password = hashed_password
 
-    def getAge(self):
+    def getAge(self) -> int:
         now = date.today()
         # Subtracts an extra year if the current month and day
         # are smaller than the birth month and day

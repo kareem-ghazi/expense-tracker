@@ -6,8 +6,10 @@ from datetime import date
 
 class ExpenseTracker:
     def __init__(self) -> None:
+        # TODO: map users by ids and expenses by users
         self.users: dict[str, User] = {}
-        self.current_user = None
+        self.usernames_to_ids: dict[str, int] = {}
+        self.current_user: User | None = None
 
     def login(self, *, username: str, password: str) -> None:
         retrieved_user = self.users.get(username, None)
