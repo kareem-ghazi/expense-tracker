@@ -2,12 +2,17 @@ from datetime import date
 
 
 class User:
+    id: int = 1
+    
     def __init__(self, *, name: str, dateOfBirth: date,
                  username: str, hashed_password: bytes) -> None:
+        self.id = User.id
         self.name = name
         self.dateOfBirth = dateOfBirth
         self.username = username
         self.hashed_password = hashed_password
+        
+        User.id += 1
 
     def getAge(self) -> int:
         now = date.today()

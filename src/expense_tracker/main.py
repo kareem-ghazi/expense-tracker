@@ -14,9 +14,18 @@ def main() -> None:
     et = ExpenseTracker()
     et.signup(name="Kareem", dateOfBirth=datetime(2005, 3, 13),
               username="kareemgh", plain_password="123456")
-    et.signup(name="Kareem", dateOfBirth=datetime(2005, 3, 13),
-                  username="kareemgh", plain_password="123456")
     et.login(username="kareemgh", password="123456")
+    
+    et.add_expense(expense=Expense(id=1, amount=10))
+    et.add_expense(expense=Expense(id=5, amount=20))
+    et.add_expense(expense=Expense(id=3, amount=30))
+    et.add_expense(expense=Expense(id=2, amount=40))
+    et.add_expense(expense=Expense(id=6, amount=10))
+    et.add_expense(expense=Expense(id=7, amount=20))
+    et.add_expense(expense=Expense(id=8, amount=30))
+    et.add_expense(expense=Expense(id=9, amount=40))
+    
+    et.summarize_expenses()
     # print(user)
 
 
