@@ -1,5 +1,9 @@
 # TASKS
 
+
+
+========
+
 - [x] Fix environments and running python code easily
 - [ ] Create a sequence diagram for one of the functions in the expense_tracker.py
 - [ ] Create a use case diagram explaining the system

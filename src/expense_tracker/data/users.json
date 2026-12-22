@@ -1,0 +1,23 @@
+{
+  "1": {
+    "id": 1,
+    "name": "Kareem",
+    "dateOfBirth": "2005-03-13T00:00:00",
+    "username": "kareemgh",
+    "hashed_password": "$2b$12$ZjOQ3wV5CDpP8NcnoJR9JuYq9zG2dsSwALx.QuszU8cZwgT6LG.rK"
+  },
+  "2": {
+    "id": 2,
+    "name": "Kareem",
+    "dateOfBirth": "2005-03-13T00:00:00",
+    "username": "kareemgh1",
+    "hashed_password": "$2b$12$F16k0xT5YphuZLlxwxpkGey6tDwAX/rc1Ud2XLQs4I2Ow0mjfJ37G"
+  },
+  "3": {
+    "id": 3,
+    "name": "Kareem",
+    "dateOfBirth": "2005-03-13T00:00:00",
+    "username": "kareemgh2",
+    "hashed_password": "$2b$12$Gyco39UEp8s2f0YplWkiBO3KSBLycpE.98xIAuvGka6wZbCWs67my"
+  }
+}

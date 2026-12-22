@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime, date
 from expense_category import ExpenseCategory
 
 
@@ -34,6 +34,23 @@ class Expense:
         if description is not None:
             self.description = description
 
+    def to_dict(self) -> dict:
+        return {"id": self.id,
+                "amount": self.amount,
+                "date": self.date.isoformat(),
+                "description": self.description,
+                "expense_category": self.expenseCategory.to_dict()}
+        
+    @classmethod
+    def from_dict(cls, data: dict) -> "Expense":
+        return cls(
+            id=data["id"],
+            amount=data["amount"],
+            date=datetime.fromisoformat(data["date"]),
+            description=data["description"],
+            expenseCategory=ExpenseCategory.from_dict(data["expense_category"])
+        )
+    
     def __str__(self) -> str:
         return (
             f"Expense #{self.id}\n"
